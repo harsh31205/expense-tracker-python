@@ -1,0 +1,1 @@
+{"income": 5500.0, "expense": 1700.0, "transactions": [{"type": "income", "amount": 500.0, "date": "2026-04-30"}, {"type": "expense", "amount": 200.0, "date": "2026-04-30"}, {"type": "income", "amount": 5000.0, "date": "2026-04-30"}, {"type": "expense", "amount": 700.0, "date": "2026-04-30"}, {"type": "expense", "amount": 800.0, "date": "2026-04-30"}]}
