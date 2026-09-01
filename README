@@ -1,0 +1,79 @@
+# 💰 Expense Tracker
+
+A simple and easy-to-use web application for tracking income and expenses.
+
+I initially built this project as a Python console application. As I continued working on it, I converted it into a web application using Flask and created a frontend with HTML, CSS, and JavaScript.
+
+The goal of this project is to make it easy to keep track of income, expenses, and the current balance in one place.
+
+---
+
+## ✨ Features
+
+- ➕ Add Income
+- ➖ Add Expenses
+- 💰 View Current Balance
+- 📈 Track Total Income
+- 📉 Track Total Expenses
+- 📝 View Recent Transactions
+- 🏷️ Add Categories to Transactions
+- 📅 Automatically Save Date and Time
+- 💾 Store Data Using JSON
+
+---
+
+## 🛠️ Technologies Used
+
+- 🐍 Python
+- 🌶️ Flask
+- 🌐 HTML
+- 🎨 CSS
+- ⚡ JavaScript
+- 📄 JSON
+
+---
+
+## 📁 Project Structure
+
+```text
+expense-tracker/
+│
+├── app.py
+├── data.json
+│
+├── templates/
+│   └── index.html
+│
+└── static/
+    ├── style.css
+    └── script.js
+
+🚀 How to Run the Project
+1.Clone or download this repository.
+2.Open the project folder.
+3.Install Flask if it is not already installed:
+
+          pip install flask
+
+4.Run the application:
+
+          python app.py
+
+5.Open the application in your browser:
+
+    http://127.0.0.1:5000
+
+🔮 Future Improvements
+🗑️ Delete Transactions
+✏️ Edit Transactions
+🔍 Search and Filter Transactions
+📊 Add Better Data Visualization
+🎨 Improve the User Interface
+
+👨‍💻 Author
+
+Harshit Shrivastava
+
+This project is being developed as part of my learning journey in Python and web development. I plan to continue improving it by adding more features and making the application better over time.
+
+⭐ If you like this project, feel free to give it a star!

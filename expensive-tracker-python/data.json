@@ -1,0 +1,18 @@
+{
+    "income": 60000.0,
+    "expense": 5000.0,
+    "transactions": [
+        {
+            "type": "Income",
+            "amount": 60000.0,
+            "category": "Salary",
+            "date": "02-09-2026 01:04"
+        },
+        {
+            "type": "Expense",
+            "amount": 5000.0,
+            "category": "Food",
+            "date": "02-09-2026 01:04"
+        }
+    ]
+}

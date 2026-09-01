@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Expense Tracker</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>💰 Expense Tracker</h1>
+
+        <!-- Balance Section -->
+<div class="balance-card">
+    <h2>Current Balance</h2>
+    <h3>₹ {{ balance }}</h3>
+</div>
+
+<!-- Income and Expense -->
+<div class="summary">
+
+    <div class="income-card">
+        <h3>Total Income</h3>
+        <p>₹ {{ income }}</p>
+    </div>
+
+
+</div>
+
+
+        <!-- Income and Expense -->
+        <div class="summary">
+
+            <div class="income-card">
+                <h3>Total Income</h3>
+                <p>₹ 0</p>
+            </div>
+
+            <div class="expense-card">
+                <h3>Total Expense</h3>
+                <p>₹ 0</p>
+            </div>
+
+        </div>
+
+
+        <!-- Buttons -->
+        <div class="buttons">
+    <button onclick="showIncomeForm()">Add Income</button>
+    <button onclick="showExpenseForm()">Add Expense</button>
+</div>
+
+<!-- Income Form -->
+<div id="incomeForm" class="form-box">
+    <h2>Add Income</h2>
+
+    <form action="/add_income" method="POST">
+
+        <input
+            type="number"
+            name="amount"
+            placeholder="Enter income amount"
+            required
+        >
+
+        <input
+            type="text"
+            name="category"
+            placeholder="Enter category (Salary, Freelance, etc.)"
+            required
+        >
+
+        <button type="submit">Add Income</button>
+
+    </form>
+</div>
+
+<!-- Expense Form -->
+<div id="expenseForm" class="form-box">
+    <h2>Add Expense</h2>
+
+    <form action="/add_expense" method="POST">
+
+        <input
+            type="number"
+            name="amount"
+            placeholder="Enter expense amount"
+            required
+        >
+
+        <input
+            type="text"
+            name="category"
+            placeholder="Enter category (Food, Travel, Shopping, etc.)"
+            required
+        >
+
+        <button type="submit">Add Expense</button>
+
+    </form>
+</div>
+
+
+        <!-- Transactions -->
+        <div class="transactions">
+    <h2>Recent Transactions</h2>
+
+    {% if transactions %}
+
+        {% for transaction in transactions %}
+<div class="transaction-item {{ transaction.type.lower() }}">
+
+    <div class="transaction-details">
+        <strong>{{ transaction.type }}</strong>
+        <p>Category: {{ transaction.category }}</p>
+        <small>{{ transaction.date }}</small>
+    </div>
+
+    <span class="transaction-amount">
+        ₹ {{ transaction.amount }}
+    </span>
+
+</div>
+{% endfor %}
+
+    {% else %}
+
+        <p>No transactions yet.</p>
+
+    {% endif %}
+
+</div>
+
+    </div>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
